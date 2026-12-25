@@ -33,4 +33,10 @@ A/B testing projects are being prepared for publication.
 
 ## 🧰 Tools
 
-- **Data:** SQL
+- **Data:** SQL (PostgreSQL), Python (pandas, NumPy, SciPy), Jupyter, Yandex DataLens
+- **AI:** Claude, Claude Code, ChatGPT, DeepSeek API
+- **Delivery:** requirements and specifications, acceptance criteria, risk register, RACI, Git
+
+---
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/tamara-vorobyeva)
